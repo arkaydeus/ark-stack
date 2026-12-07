@@ -11,15 +11,15 @@
   "type": "module",
   "dependencies": {
     "@ark-stack/shared": "workspace:*",
-    "postgres": "4.1.1"
+    "postgres": "4.2.0"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@types/bun": "1.4.5",
     "@types/pg": "8.23.1",
-    "@vercel/functions": "3.11.3",
-    "oxfmt": "0.78.0",
-    "oxlint": "1.93.0",
+    "@vercel/functions": "3.12.1",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
     "pg": "8.23.1",
     "typescript": "5.9.3"
   },
